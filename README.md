@@ -15,7 +15,7 @@ host: undergraduate — computer science
 kernel: c++ 
 shell: bash
 editor: vs code / neovim / visual studio
-languages: c, c++, javascript, python
+languages: c, c++, python
 focus: games, systems, graphics, real-time
 current: unknown
 uptime: 4y 8m 2d (since 26 mar 2022)
