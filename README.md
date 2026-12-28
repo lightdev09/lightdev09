@@ -18,7 +18,7 @@ editor: vs code / neovim / visual studio
 languages: c, c++, python
 focus: games, systems, graphics, real-time
 current: unknown
-uptime: 4y 9m 1d (since 26 mar 2022)
+uptime: 4y 9m 2d (since 26 mar 2022)
 ```
 
 </td>
